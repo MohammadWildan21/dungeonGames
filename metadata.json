@@ -1,0 +1,6 @@
+{
+  "name": "Dungeon Escape & Relics",
+  "description": "Turn-based dungeon crawler berbasis struktur data Graph, Stack, Queue, dan BFS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
